@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "firstName": "Alyssa",
+    "lastName": "Reyes",
+    "age": 19,
+    "course": "BS Computer Science",
+    "gpa": 3.9,
+    "email": "alyssa.reyes@example.ph"
+  },
+  {
+    "id": 2,
+    "firstName": "Miguel",
+    "lastName": "Santos",
+    "age": 20,
+    "course": "BS Information Technology",
+    "gpa": 3.6,
+    "email": "miguel.santos@example.ph"
+  },
+  {
+    "id": 3,
+    "firstName": "Arjohn",
+    "lastName": "Minosa",
+    "age": 18,
+    "course": "BS Information Systems",
+    "gpa": 3.8,
+    "email": "arjohn.minosa@example.ph"
+  },
+  {
+    "id": 4,
+    "firstName": "Daniel",
+    "lastName": "Lopez",
+    "age": 21,
+    "course": "BS Computer Engineering",
+    "gpa": 3.5,
+    "email": "daniel.lopez@example.ph"
+  }
+]
